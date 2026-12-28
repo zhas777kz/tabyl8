@@ -1,1 +1,1 @@
-Tabyl 8 v2. Upload index.html and app.js to existing GitHub repository root. Test submission and photos before revoking direct INSERT privileges. No secret keys in these files. Matching uses category and shared words, not AI.
+Tabyl 8 v3. Upload index.html and app.js to GitHub. Test CAPTCHA and photos before revoking direct INSERT permissions. No smart search or map.
