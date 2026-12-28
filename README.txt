@@ -1,1 +1,1 @@
-Tabyl 8 v3. Upload index.html and app.js to GitHub. Test CAPTCHA and photos before revoking direct INSERT permissions. No smart search or map.
+Tabyl 8 v5. Upload index.html and app.js to GitHub Pages root. Existing Supabase configuration retained. Test CAPTCHA, photo upload, moderation and logout before launch. Direct INSERT must be revoked after successful migration. No secret keys included.
