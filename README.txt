@@ -1,1 +1,1 @@
-Tabyl 8 v5. Upload index.html and app.js to GitHub Pages root. Existing Supabase configuration retained. Test CAPTCHA, photo upload, moderation and logout before launch. Direct INSERT must be revoked after successful migration. No secret keys included.
+Tabyl 8 v6. Upload index.html and app.js to GitHub Pages. Existing Supabase configuration retained. Test on staging or after upload. No database migration.
